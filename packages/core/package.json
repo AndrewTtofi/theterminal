@@ -12,17 +12,17 @@
     "ws": "^8.23.0"
   },
   "dependencies": {
-    "@anthropic-ai/claude-agent-sdk": "^0.3.323",
-    "@aws-sdk/client-sts": "3.1161.0",
+    "@anthropic-ai/claude-agent-sdk": "^0.3.330",
+    "@aws-sdk/client-sts": "3.1175.0",
     "@fastify/cookie": "^11.1.5",
     "@fastify/websocket": "^11.3.7",
-    "@google/gemini-cli": "0.68.0",
+    "@google/gemini-cli": "0.70.0",
     "@napi-rs/keyring": "2.1.2",
-    "@openai/codex": "0.169.0",
-    "@simplewebauthn/server": "14.0.3",
+    "@openai/codex": "0.171.0",
+    "@simplewebauthn/server": "14.1.0",
     "@theterminal/shared": "workspace:*",
     "acme-client": "5.4.0",
-    "better-sqlite3": "^13.1.1",
+    "better-sqlite3": "^13.2.0",
     "bonjour-service": "1.4.4",
     "fastify": "^5.12.8",
     "zod": "4.6.7"
